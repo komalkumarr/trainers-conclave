@@ -1,0 +1,289 @@
+FUNCTIONAL REQUIREMENTS DOCUMENT (FRD)
+Corporate Trainers & Enterprise Networking Platform
+________________________________________
+1. Document Overview
+1.1 Purpose
+This document defines the functional requirements for the proposed Corporate Trainers & Enterprise Networking Platform. It outlines system capabilities, user roles, modules, workflows, and phased implementation strategy for client review and approval.
+1.2 Objective
+To build a scalable digital platform that enables:
+•	Corporate organizations to post training assignments
+•	Trainers to showcase profiles and apply to assignments
+•	Vendors to participate in assignments and marketplace activities
+•	Users to network through posts and content
+•	Platform owner to monetize via subscriptions, commissions, and events
+________________________________________
+2. System Overview
+The platform will function as a multi-role ecosystem with networking, marketplace, assignment management, events, subscription control, and gamification capabilities.
+The platform will be web-based and mobile-first in design.
+________________________________________
+3. User Roles & Permissions
+3.1 Guest User
+•	Browse public profiles
+•	View public assignments
+•	View events (public)
+•	View whitepapers/videos
+•	Cannot apply or communicate
+________________________________________
+3.2 Trainer
+•	Create and manage profile
+•	Add LinkedIn URL
+•	Apply to training assignments
+•	Post content
+•	Participate in events
+•	Sell training products (if subscribed)
+•	Earn gamification points
+•	Communicate based on subscription eligibility
+________________________________________
+3.3 Corporate
+•	Create company profile
+•	Post training assignments
+•	Review and manage applications
+•	Update assignment status
+•	Host events
+•	Purchase marketplace products
+•	Communicate based on subscription
+________________________________________
+3.4 Vendor
+•	Post training assignments
+•	Sell products/services
+•	Participate in marketplace
+•	Host events (if allowed by subscription)
+________________________________________
+3.5 Super Admin (Platform Owner)
+•	Manage users
+•	Manage subscriptions
+•	Configure commissions
+•	Moderate content
+•	Manage awards
+•	View analytics
+•	Access audit logs
+________________________________________
+4. Functional Modules
+________________________________________
+MODULE 1: Identity & Access Management
+Features:
+•	User registration & login
+•	Role-based access control
+•	Email verification
+•	Password reset
+•	Subscription plan association
+•	Communication permissions based on subscription
+Business Rules:
+•	Communication is allowed only if user subscription tier permits
+•	Role-specific dashboards
+•	Inactive users cannot access restricted modules
+________________________________________
+MODULE 2: Trainer Profile Management
+Features:
+•	Profile creation
+•	Expertise listing
+•	Years of experience
+•	Bio
+•	Certifications
+•	LinkedIn profile link
+•	Profile visibility settings
+•	Verification badge (admin controlled)
+Verification:
+•	Admin approves/rejects trainer verification
+•	Badge displayed publicly upon approval
+________________________________________
+MODULE 3: Training Assignment Engine
+Core business module.
+Assignment Creation:
+•	Posted by Corporate or Vendor
+•	Title
+•	Description
+•	Location
+•	Budget
+•	Timeline
+•	Required expertise
+Application Process:
+•	Trainers apply with proposal
+•	Application status tracking
+Status Management:
+•	Assignment statuses:
+o	Open
+o	In Review
+o	Shortlisted
+o	Closed
+o	Paused
+Auto-Pause Logic:
+•	If assignment owner does not update status within defined interval, system auto-pauses the assignment
+•	Notification sent before auto-pause
+________________________________________
+MODULE 4: Marketplace
+Sellers:
+•	Website Owner
+•	Trainer
+•	Vendor
+Products:
+•	Courses
+•	Workshops
+•	Digital products
+•	Training materials
+Features:
+•	Product listing
+•	Product categories
+•	Order management
+•	Commission calculation
+•	Admin-configurable commission rate
+•	Revenue tracking dashboard
+Payment:
+•	Integrated payment gateway
+•	Commission deducted automatically
+•	Seller payout tracking
+________________________________________
+MODULE 5: Social Feed & Community
+Features:
+•	Create posts
+•	Post categories
+•	User interests
+•	Personalized feed
+•	Like & comment
+•	Follow users
+Feed Logic:
+•	Based on:
+o	User role
+o	Interests
+o	Engagement
+o	Followed accounts
+________________________________________
+MODULE 6: Events Management
+Event Types:
+•	Free events
+•	Paid events
+Features:
+•	Event creation
+•	RSVP system
+•	Ticketing (for paid events)
+•	Event dashboard
+•	Attendee tracking
+________________________________________
+MODULE 7: Subscription Management
+Subscription Plans:
+•	Free
+•	Premium Trainer
+•	Corporate Premium
+•	Vendor Premium
+Controlled Access:
+•	Messaging access
+•	Assignment posting limits
+•	Marketplace access
+•	Event hosting rights
+•	Profile visibility enhancements
+Features:
+•	Plan selection
+•	Upgrade/downgrade
+•	Subscription renewal
+•	Admin pricing configuration
+________________________________________
+MODULE 8: Gamification System
+Features:
+•	Points accumulation
+•	Badges
+•	Leaderboard
+•	Engagement scoring
+Points Earned For:
+•	Posting assignments
+•	Applying to assignments
+•	Completing assignments
+•	Hosting events
+•	Selling products
+•	Posting content
+________________________________________
+MODULE 9: Content Authority
+Whitepapers
+•	Upload/download
+•	Categorization
+•	Access control (subscription based)
+Awards
+•	Admin-managed awards
+•	Public recognition display
+Videos
+•	Upload or embed
+•	Category tagging
+•	Featured content section
+________________________________________
+5. Communication System
+•	Email-based notifications
+•	In-platform messaging (based on subscription tier)
+•	System alerts
+•	Assignment status updates
+•	Event reminders
+________________________________________
+6. Administrative Controls
+•	User management
+•	Role assignment
+•	Content moderation
+•	Commission configuration
+•	Subscription pricing configuration
+•	Platform analytics
+•	Audit logging
+________________________________________
+7. Non-Functional Requirements
+•	Mobile-first responsive design
+•	Scalable architecture
+•	Secure authentication
+•	Data encryption
+•	Role-based authorization
+•	Performance optimization
+•	SEO-friendly structure
+•	Modular system design
+________________________________________
+8. Phased Implementation Plan
+________________________________________
+PHASE 1 – Core Platform (Foundation)
+Duration: Estimated 8–10 weeks
+Includes:
+•	User registration & roles
+•	Trainer profile
+•	Corporate profile
+•	Assignment engine
+•	Application flow
+•	Email notifications
+•	Basic subscription logic
+•	Admin panel (basic)
+Objective:
+Deliver core value and assignment ecosystem.
+________________________________________
+PHASE 2 – Engagement Layer
+Duration: Estimated 6–8 weeks
+Includes:
+•	Social feed
+•	Posts & categories
+•	Interests
+•	Events (Free)
+•	Basic gamification
+•	Trainer verification badge system
+•	Content module (Whitepapers, Videos)
+Objective:
+Increase engagement and retention.
+________________________________________
+PHASE 3 – Monetization & Advanced Features
+Duration: Estimated 8–10 weeks
+Includes:
+•	Marketplace
+•	Commission engine
+•	Paid events
+•	Advanced subscription tiers
+•	Leaderboard
+•	Awards module
+•	Analytics dashboard
+•	In-platform messaging
+Objective:
+Activate full revenue engine and ecosystem maturity.
+________________________________________
+9. Assumptions
+•	Payment gateway provider will be finalized by client
+•	Subscription pricing structure to be configurable
+•	Commission percentage to be configurable
+
+________________________________________
+
+________________________________________
+12. Approval Section
+Client Name:
+Authorized Signatory:
+Signature:
+Date:
+
